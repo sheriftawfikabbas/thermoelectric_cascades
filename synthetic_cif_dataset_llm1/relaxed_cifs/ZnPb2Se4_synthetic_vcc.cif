@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_Zn(PbSe2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.90235934
+_cell_length_b   5.92512571
+_cell_length_c   5.92512626
+_cell_angle_alpha   89.99999457
+_cell_angle_beta   90.00000876
+_cell_angle_gamma   90.00000616
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Zn(PbSe2)2
+_chemical_formula_sum   'Zn1 Pb2 Se4'
+_cell_volume   207.21482534
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zn  Zn0  1  0.50000001  0.50000023  0.00000001  1
+  Pb  Pb1  1  0.00000011  0.00000007  0.00000007  1
+  Pb  Pb2  1  -0.00000033  0.50000006  0.50000010  1
+  Se  Se3  1  0.30282996  0.23383887  0.26616064  1
+  Se  Se4  1  0.30283039  0.76616084  0.73383921  1
+  Se  Se5  1  0.69716986  0.23383921  0.73383923  1
+  Se  Se6  1  0.69717000  0.76616072  0.26616074  1

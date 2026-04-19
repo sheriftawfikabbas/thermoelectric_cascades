@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_TlAgTe2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.61743510
+_cell_length_b   6.63972260
+_cell_length_c   6.63972257
+_cell_angle_alpha   90.00000189
+_cell_angle_beta   89.99999909
+_cell_angle_gamma   90.00000029
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   TlAgTe2
+_chemical_formula_sum   'Tl2 Ag2 Te4'
+_cell_volume   291.73568781
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tl  Tl0  1  0.00000010  -0.00000001  -0.00000001  1
+  Tl  Tl1  1  -0.00000001  0.49999999  0.50000002  1
+  Ag  Ag2  1  0.50000000  0.00000001  0.50000002  1
+  Ag  Ag3  1  0.50000001  0.49999999  -0.00000000  1
+  Te  Te4  1  0.25946462  0.25000000  0.25000002  1
+  Te  Te5  1  0.25946461  0.74999999  0.74999999  1
+  Te  Te6  1  0.74053533  0.25000006  0.74999993  1
+  Te  Te7  1  0.74053535  0.74999996  0.25000004  1

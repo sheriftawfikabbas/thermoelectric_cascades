@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_Al2CdSe4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.80767906
+_cell_length_b   5.75692037
+_cell_length_c   5.75691979
+_cell_angle_alpha   90.00000342
+_cell_angle_beta   89.99999822
+_cell_angle_gamma   90.00001174
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Al2CdSe4
+_chemical_formula_sum   'Al2 Cd1 Se4'
+_cell_volume   192.47884764
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Al  Al0  1  0.00000022  0.00000035  0.00000044  1
+  Al  Al1  1  -0.00000021  0.49999976  0.49999950  1
+  Cd  Cd2  1  0.50000003  0.49999980  0.00000035  1
+  Se  Se3  1  0.22383261  0.23516158  0.26483809  1
+  Se  Se4  1  0.22383268  0.76483850  0.73516161  1
+  Se  Se5  1  0.77616740  0.23516165  0.73516154  1
+  Se  Se6  1  0.77616726  0.76483836  0.26483848  1

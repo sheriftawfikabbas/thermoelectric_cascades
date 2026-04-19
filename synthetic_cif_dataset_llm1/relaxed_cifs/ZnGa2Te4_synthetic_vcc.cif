@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_Zn(GaTe2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.13727905
+_cell_length_b   6.13464951
+_cell_length_c   6.13464951
+_cell_angle_alpha   90.00000814
+_cell_angle_beta   90.00000712
+_cell_angle_gamma   89.99999031
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Zn(GaTe2)2
+_chemical_formula_sum   'Zn1 Ga2 Te4'
+_cell_volume   230.96989734
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zn  Zn0  1  0.50000043  0.50000039  -0.00000038  1
+  Ga  Ga1  1  -0.00000002  0.00000005  -0.00000007  1
+  Ga  Ga2  1  -0.00000001  0.49999994  0.50000004  1
+  Te  Te3  1  0.25479819  0.24809436  0.25190565  1
+  Te  Te4  1  0.25479860  0.75190524  0.74809473  1
+  Te  Te5  1  0.74520144  0.24809475  0.74809475  1
+  Te  Te6  1  0.74520137  0.75190526  0.25190528  1

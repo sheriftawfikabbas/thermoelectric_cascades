@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_Cd(InSe2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.12596667
+_cell_length_b   6.12374177
+_cell_length_c   6.12374172
+_cell_angle_alpha   89.99999481
+_cell_angle_beta   90.00000250
+_cell_angle_gamma   89.99999597
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cd(InSe2)2
+_chemical_formula_sum   'Cd1 In2 Se4'
+_cell_volume   229.72505490
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cd  Cd0  1  0.50000019  0.50000018  -0.00000015  1
+  In  In1  1  -0.00000030  -0.00000008  -0.00000008  1
+  In  In2  1  -0.00000012  0.50000007  0.50000007  1
+  Se  Se3  1  0.24816410  0.24100184  0.25899815  1
+  Se  Se4  1  0.24816409  0.75899798  0.74100200  1
+  Se  Se5  1  0.75183600  0.24100193  0.74100210  1
+  Se  Se6  1  0.75183603  0.75899809  0.25899790  1

@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_Tl2HgS4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.88956383
+_cell_length_b   5.88320355
+_cell_length_c   5.88320356
+_cell_angle_alpha   90.00000035
+_cell_angle_beta   89.99999958
+_cell_angle_gamma   90.00000005
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Tl2HgS4
+_chemical_formula_sum   'Tl2 Hg1 S4'
+_cell_volume   203.85007880
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Tl  Tl0  1  0.00000001  -0.00000000  -0.00000000  1
+  Tl  Tl1  1  0.00000001  0.49999999  0.50000000  1
+  Hg  Hg2  1  0.49999999  0.50000000  -0.00000000  1
+  S  S3  1  0.25052646  0.24649692  0.25350308  1
+  S  S4  1  0.25052646  0.75350309  0.74649693  1
+  S  S5  1  0.74947354  0.24649691  0.74649692  1
+  S  S6  1  0.74947353  0.75350310  0.25350308  1

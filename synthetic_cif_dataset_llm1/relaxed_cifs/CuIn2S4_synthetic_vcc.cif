@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_In2CuS4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.48177215
+_cell_length_b   5.58667683
+_cell_length_c   5.58667688
+_cell_angle_alpha   90.00009364
+_cell_angle_beta   90.00000725
+_cell_angle_gamma   89.99997795
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   In2CuS4
+_chemical_formula_sum   'In2 Cu1 S4'
+_cell_volume   171.09136175
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  In  In0  1  -0.00000139  0.00000049  -0.00000080  1
+  In  In1  1  0.00000041  0.49999988  0.49999991  1
+  Cu  Cu2  1  0.50000050  0.49999977  0.00000051  1
+  S  S3  1  0.28343476  0.25190207  0.24809765  1
+  S  S4  1  0.28343404  0.74809755  0.75190381  1
+  S  S5  1  0.71656540  0.25190273  0.75190119  1
+  S  S6  1  0.71656629  0.74809751  0.24809771  1

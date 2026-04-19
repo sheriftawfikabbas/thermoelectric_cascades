@@ -1,0 +1,34 @@
+# generated using pymatgen
+data_CdSnS2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   4.65297436
+_cell_length_b   6.76700129
+_cell_length_c   6.76700237
+_cell_angle_alpha   89.99998479
+_cell_angle_beta   90.00002482
+_cell_angle_gamma   89.99996204
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   CdSnS2
+_chemical_formula_sum   'Cd2 Sn2 S4'
+_cell_volume   213.07046210
+_cell_formula_units_Z   2
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cd  Cd0  1  0.50000040  -0.00000018  0.49999953  1
+  Cd  Cd1  1  0.49999997  0.49999991  0.00000065  1
+  Sn  Sn2  1  0.00000423  0.00000050  -0.00000128  1
+  Sn  Sn3  1  -0.00000371  0.50000030  0.49999993  1
+  S  S4  1  0.29877900  0.24983116  0.25016038  1
+  S  S5  1  0.29878016  0.75016909  0.74983960  1
+  S  S6  1  0.70121967  0.24983938  0.74983193  1
+  S  S7  1  0.70122026  0.75015982  0.25016928  1

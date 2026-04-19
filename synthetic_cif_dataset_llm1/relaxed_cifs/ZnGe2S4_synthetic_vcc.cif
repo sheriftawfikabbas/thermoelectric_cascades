@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_Zn(GeS2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.41164915
+_cell_length_b   5.41495293
+_cell_length_c   5.41495281
+_cell_angle_alpha   89.99997348
+_cell_angle_beta   90.00001411
+_cell_angle_gamma   89.99999604
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Zn(GeS2)2
+_chemical_formula_sum   'Zn1 Ge2 S4'
+_cell_volume   158.67883176
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Zn  Zn0  1  0.50000021  0.50000016  -0.00000017  1
+  Ge  Ge1  1  -0.00000031  -0.00000036  -0.00000058  1
+  Ge  Ge2  1  -0.00000111  0.50000118  0.50000090  1
+  S  S3  1  0.24142444  0.24477457  0.25522393  1
+  S  S4  1  0.24142300  0.75522452  0.74477583  1
+  S  S5  1  0.75857686  0.24477536  0.74477569  1
+  S  S6  1  0.75857691  0.75522457  0.25522440  1

@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_Ga2AgSe4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.94818827
+_cell_length_b   5.08627396
+_cell_length_c   5.08627586
+_cell_angle_alpha   90.00002897
+_cell_angle_beta   90.00020080
+_cell_angle_gamma   90.00032365
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Ga2AgSe4
+_chemical_formula_sum   'Ga2 Ag1 Se4'
+_cell_volume   179.75096795
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Ga  Ga0  1  0.00000025  0.00000087  -0.00000275  1
+  Ga  Ga1  1  0.00000042  0.49999704  0.49999751  1
+  Ag  Ag2  1  0.50000063  0.50000135  0.00000066  1
+  Se  Se3  1  0.24025352  0.24488626  0.25511253  1
+  Se  Se4  1  0.24025199  0.75511056  0.74488910  1
+  Se  Se5  1  0.75974547  0.24488990  0.74488911  1
+  Se  Se6  1  0.75974767  0.75511401  0.25511385  1

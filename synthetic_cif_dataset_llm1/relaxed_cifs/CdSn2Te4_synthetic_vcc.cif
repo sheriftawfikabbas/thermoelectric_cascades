@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_Cd(SnTe2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.34067721
+_cell_length_b   6.36929862
+_cell_length_c   6.36929979
+_cell_angle_alpha   89.99999585
+_cell_angle_beta   90.00000491
+_cell_angle_gamma   89.99999805
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cd(SnTe2)2
+_chemical_formula_sum   'Cd1 Sn2 Te4'
+_cell_volume   257.22841791
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cd  Cd0  1  0.50000056  0.50000034  -0.00000025  1
+  Sn  Sn1  1  0.00000049  0.00000012  0.00000028  1
+  Sn  Sn2  1  -0.00000049  0.49999995  0.50000047  1
+  Te  Te3  1  0.28743470  0.21966707  0.28033289  1
+  Te  Te4  1  0.28743475  0.78033224  0.71966686  1
+  Te  Te5  1  0.71256497  0.21966799  0.71966649  1
+  Te  Te6  1  0.71256502  0.78033227  0.28033326  1

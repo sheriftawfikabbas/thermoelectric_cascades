@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_Cu(SiS2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.27578250
+_cell_length_b   5.24532644
+_cell_length_c   5.24532614
+_cell_angle_alpha   90.00000016
+_cell_angle_beta   90.00000802
+_cell_angle_gamma   90.00000301
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cu(SiS2)2
+_chemical_formula_sum   'Cu1 Si2 S4'
+_cell_volume   145.15496687
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cu  Cu0  1  0.50000061  0.49999999  -0.00000040  1
+  Si  Si1  1  -0.00000018  -0.00000026  -0.00000020  1
+  Si  Si2  1  -0.00000055  0.50000026  0.50000066  1
+  S  S3  1  0.21700773  0.25302938  0.24697040  1
+  S  S4  1  0.21700766  0.74697081  0.75302925  1
+  S  S5  1  0.78299243  0.25302888  0.75302937  1
+  S  S6  1  0.78299230  0.74697094  0.24697092  1

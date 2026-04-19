@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_Hg(PbS2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.97895678
+_cell_length_b   6.17501091
+_cell_length_c   6.17501150
+_cell_angle_alpha   89.99998241
+_cell_angle_beta   89.99999718
+_cell_angle_gamma   90.00000777
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Hg(PbS2)2
+_chemical_formula_sum   'Hg1 Pb2 S4'
+_cell_volume   227.98218638
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Hg  Hg0  1  0.50000020  0.50000019  -0.00000021  1
+  Pb  Pb1  1  0.00000008  -0.00000028  0.00000000  1
+  Pb  Pb2  1  -0.00000010  0.50000027  0.50000021  1
+  S  S3  1  0.26052057  0.26328103  0.23671898  1
+  S  S4  1  0.26052094  0.73671906  0.76328100  1
+  S  S5  1  0.73947929  0.26328110  0.76328116  1
+  S  S6  1  0.73947902  0.73671864  0.23671886  1

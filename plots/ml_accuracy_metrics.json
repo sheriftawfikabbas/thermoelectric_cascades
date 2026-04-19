@@ -1,0 +1,285 @@
+{
+  "kappa_L": {
+    "model": "Layer 3 \u2014 \u03ba_L (GP, log-transform)",
+    "units": "W m\u207b\u00b9 K\u207b\u00b9",
+    "n_training": 33,
+    "rmse": 0.3675,
+    "mae": 0.1358,
+    "mape_pct": 5.32,
+    "r2": 0.9889,
+    "max_error": 1.9115,
+    "mean_abs_z": 0.8925,
+    "coverage_68": 0.7879,
+    "coverage_95": 0.9091,
+    "picp_50": 0.5152,
+    "picp_90": 0.9091,
+    "mean_nll": -0.9637,
+    "mean_crps": 0.1077,
+    "per_sample": [
+      {
+        "label": "Cd1.6Cu3.4In3Te8",
+        "T_K": 300.0,
+        "y_true": 0.512,
+        "y_pred": 0.4721,
+        "y_std": 0.0389,
+        "z_score": 1.0261
+      },
+      {
+        "label": "Cd1.6Cu3.4In3Te8",
+        "T_K": 475.0,
+        "y_true": 0.312,
+        "y_pred": 0.3263,
+        "y_std": 0.0169,
+        "z_score": -0.8467
+      },
+      {
+        "label": "Cd1.6Cu3.4In3Te8",
+        "T_K": 700.0,
+        "y_true": 0.202,
+        "y_pred": 0.2015,
+        "y_std": 0.0115,
+        "z_score": 0.0463
+      },
+      {
+        "label": "Cd1.6Cu3.4In3Te8",
+        "T_K": 900.0,
+        "y_true": 0.15,
+        "y_pred": 0.1498,
+        "y_std": 0.0153,
+        "z_score": 0.011
+      },
+      {
+        "label": "CdIn2Te4",
+        "T_K": 300.0,
+        "y_true": 1.45,
+        "y_pred": 1.362,
+        "y_std": 0.0886,
+        "z_score": 0.9929
+      },
+      {
+        "label": "CdIn2Te4",
+        "T_K": 500.0,
+        "y_true": 0.9,
+        "y_pred": 0.9353,
+        "y_std": 0.0469,
+        "z_score": -0.7542
+      },
+      {
+        "label": "CdIn2Te4",
+        "T_K": 700.0,
+        "y_true": 0.65,
+        "y_pred": 0.6405,
+        "y_std": 0.0435,
+        "z_score": 0.2186
+      },
+      {
+        "label": "ZnIn2Te4",
+        "T_K": 300.0,
+        "y_true": 2.5,
+        "y_pred": 2.6657,
+        "y_std": 0.2012,
+        "z_score": -0.8237
+      },
+      {
+        "label": "ZnIn2Te4",
+        "T_K": 700.0,
+        "y_true": 1.2,
+        "y_pred": 1.1215,
+        "y_std": 0.0841,
+        "z_score": 0.9335
+      },
+      {
+        "label": "SnSe",
+        "T_K": 300.0,
+        "y_true": 0.9,
+        "y_pred": 0.8487,
+        "y_std": 0.0994,
+        "z_score": 0.516
+      },
+      {
+        "label": "SnSe",
+        "T_K": 500.0,
+        "y_true": 0.58,
+        "y_pred": 0.6044,
+        "y_std": 0.0399,
+        "z_score": -0.6114
+      },
+      {
+        "label": "SnSe",
+        "T_K": 700.0,
+        "y_true": 0.4,
+        "y_pred": 0.3678,
+        "y_std": 0.0248,
+        "z_score": 1.298
+      },
+      {
+        "label": "SnSe",
+        "T_K": 923.0,
+        "y_true": 0.23,
+        "y_pred": 0.2799,
+        "y_std": 0.0358,
+        "z_score": -1.3926
+      },
+      {
+        "label": "Cu2Se",
+        "T_K": 300.0,
+        "y_true": 1.0,
+        "y_pred": 0.9835,
+        "y_std": 0.1451,
+        "z_score": 0.1139
+      },
+      {
+        "label": "Cu2Se",
+        "T_K": 500.0,
+        "y_true": 0.7,
+        "y_pred": 0.7316,
+        "y_std": 0.0561,
+        "z_score": -0.5632
+      },
+      {
+        "label": "Cu2Se",
+        "T_K": 700.0,
+        "y_true": 0.55,
+        "y_pred": 0.5262,
+        "y_std": 0.0494,
+        "z_score": 0.4825
+      },
+      {
+        "label": "Cu2Se",
+        "T_K": 1000.0,
+        "y_true": 0.35,
+        "y_pred": 0.3274,
+        "y_std": 0.0806,
+        "z_score": 0.2804
+      },
+      {
+        "label": "PbTe",
+        "T_K": 300.0,
+        "y_true": 2.2,
+        "y_pred": 2.1582,
+        "y_std": 0.1445,
+        "z_score": 0.2895
+      },
+      {
+        "label": "PbTe",
+        "T_K": 500.0,
+        "y_true": 1.4,
+        "y_pred": 1.4256,
+        "y_std": 0.068,
+        "z_score": -0.3768
+      },
+      {
+        "label": "PbTe",
+        "T_K": 700.0,
+        "y_true": 1.0,
+        "y_pred": 1.0301,
+        "y_std": 0.0581,
+        "z_score": -0.5178
+      },
+      {
+        "label": "PbTe",
+        "T_K": 1000.0,
+        "y_true": 0.7,
+        "y_pred": 0.6141,
+        "y_std": 0.0856,
+        "z_score": 1.0036
+      },
+      {
+        "label": "Bi2Te3",
+        "T_K": 300.0,
+        "y_true": 1.5,
+        "y_pred": 1.5368,
+        "y_std": 0.1088,
+        "z_score": -0.3385
+      },
+      {
+        "label": "Bi2Te3",
+        "T_K": 500.0,
+        "y_true": 1.0,
+        "y_pred": 0.9696,
+        "y_std": 0.048,
+        "z_score": 0.6328
+      },
+      {
+        "label": "Bi2Te3",
+        "T_K": 700.0,
+        "y_true": 0.7,
+        "y_pred": 0.7079,
+        "y_std": 0.0498,
+        "z_score": -0.1588
+      },
+      {
+        "label": "GeTe",
+        "T_K": 300.0,
+        "y_true": 4.0,
+        "y_pred": 3.757,
+        "y_std": 0.2717,
+        "z_score": 0.8944
+      },
+      {
+        "label": "GeTe",
+        "T_K": 500.0,
+        "y_true": 2.5,
+        "y_pred": 2.5794,
+        "y_std": 0.1274,
+        "z_score": -0.6228
+      },
+      {
+        "label": "GeTe",
+        "T_K": 700.0,
+        "y_true": 1.8,
+        "y_pred": 1.7397,
+        "y_std": 0.1253,
+        "z_score": 0.4815
+      },
+      {
+        "label": "AgSbTe2",
+        "T_K": 300.0,
+        "y_true": 0.68,
+        "y_pred": 0.7325,
+        "y_std": 0.0603,
+        "z_score": -0.8708
+      },
+      {
+        "label": "AgSbTe2",
+        "T_K": 500.0,
+        "y_true": 0.45,
+        "y_pred": 0.429,
+        "y_std": 0.0242,
+        "z_score": 0.8672
+      },
+      {
+        "label": "AgSbTe2",
+        "T_K": 700.0,
+        "y_true": 0.3,
+        "y_pred": 0.3189,
+        "y_std": 0.0274,
+        "z_score": -0.6895
+      },
+      {
+        "label": "TiNiSn",
+        "T_K": 300.0,
+        "y_true": 18.0,
+        "y_pred": 16.0885,
+        "y_std": 0.4456,
+        "z_score": 4.2899
+      },
+      {
+        "label": "TiNiSn",
+        "T_K": 500.0,
+        "y_true": 10.5,
+        "y_pred": 11.057,
+        "y_std": 0.1629,
+        "z_score": -3.4202
+      },
+      {
+        "label": "TiNiSn",
+        "T_K": 700.0,
+        "y_true": 6.8,
+        "y_pred": 6.2048,
+        "y_std": 0.1928,
+        "z_score": 3.0878
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_Si2AgTe4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.10804626
+_cell_length_b   5.93697342
+_cell_length_c   5.93697458
+_cell_angle_alpha   89.99998161
+_cell_angle_beta   89.99999682
+_cell_angle_gamma   89.99999872
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Si2AgTe4
+_chemical_formula_sum   'Si2 Ag1 Te4'
+_cell_volume   215.29433952
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Si  Si0  1  -0.00000008  0.00000001  0.00000009  1
+  Si  Si1  1  -0.00000002  0.49999998  0.49999982  1
+  Ag  Ag2  1  0.49999993  0.50000001  0.00000008  1
+  Te  Te3  1  0.24474970  0.21831746  0.28168252  1
+  Te  Te4  1  0.24475006  0.78168260  0.71831745  1
+  Te  Te5  1  0.75525009  0.21831750  0.71831770  1
+  Te  Te6  1  0.75525032  0.78168243  0.28168234  1

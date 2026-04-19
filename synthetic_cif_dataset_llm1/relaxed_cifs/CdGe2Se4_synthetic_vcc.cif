@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_Cd(GeSe2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.00971656
+_cell_length_b   6.00768617
+_cell_length_c   6.00768586
+_cell_angle_alpha   89.99999935
+_cell_angle_beta   89.99999967
+_cell_angle_gamma   90.00000153
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cd(GeSe2)2
+_chemical_formula_sum   'Cd1 Ge2 Se4'
+_cell_volume   216.90444066
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cd  Cd0  1  0.50000002  0.50000001  0.00000002  1
+  Ge  Ge1  1  0.00000010  -0.00000004  -0.00000004  1
+  Ge  Ge2  1  -0.00000012  0.50000006  0.50000023  1
+  Se  Se3  1  0.23063788  0.23724515  0.26275394  1
+  Se  Se4  1  0.23063763  0.76275475  0.73724593  1
+  Se  Se5  1  0.76936226  0.23724532  0.73724582  1
+  Se  Se6  1  0.76936223  0.76275475  0.26275410  1

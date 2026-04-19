@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_Al2AgSe4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   5.91515787
+_cell_length_b   5.80709709
+_cell_length_c   5.80709506
+_cell_angle_alpha   89.99999431
+_cell_angle_beta   89.99999856
+_cell_angle_gamma   90.00002573
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Al2AgSe4
+_chemical_formula_sum   'Al2 Ag1 Se4'
+_cell_volume   199.47311171
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Al  Al0  1  -0.00000030  -0.00000006  -0.00000035  1
+  Al  Al1  1  -0.00000010  0.49999995  0.49999996  1
+  Ag  Ag2  1  0.50000022  0.50000006  0.00000008  1
+  Se  Se3  1  0.22499340  0.25747936  0.24252050  1
+  Se  Se4  1  0.22499369  0.74252038  0.75747952  1
+  Se  Se5  1  0.77500643  0.25747961  0.75748004  1
+  Se  Se6  1  0.77500665  0.74252069  0.24252025  1

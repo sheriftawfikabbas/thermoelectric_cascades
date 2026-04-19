@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_Cd(GaTe2)2
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.36611715
+_cell_length_b   6.36617148
+_cell_length_c   6.36617164
+_cell_angle_alpha   89.99999132
+_cell_angle_beta   90.00000117
+_cell_angle_gamma   89.99999756
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Cd(GaTe2)2
+_chemical_formula_sum   'Cd1 Ga2 Te4'
+_cell_volume   258.00688966
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Cd  Cd0  1  0.50000020  0.50000011  -0.00000007  1
+  Ga  Ga1  1  -0.00000031  -0.00000005  -0.00000008  1
+  Ga  Ga2  1  -0.00000016  0.50000005  0.50000006  1
+  Te  Te3  1  0.22574982  0.24590267  0.25409735  1
+  Te  Te4  1  0.22574982  0.75409722  0.74590275  1
+  Te  Te5  1  0.77425030  0.24590274  0.74590288  1
+  Te  Te6  1  0.77425033  0.75409727  0.25409711  1

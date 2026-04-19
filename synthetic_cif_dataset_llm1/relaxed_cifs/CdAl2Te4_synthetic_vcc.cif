@@ -1,0 +1,33 @@
+# generated using pymatgen
+data_Al2CdTe4
+_symmetry_space_group_name_H-M   'P 1'
+_cell_length_a   6.35415374
+_cell_length_b   6.35159905
+_cell_length_c   6.35159912
+_cell_angle_alpha   89.99998571
+_cell_angle_beta   89.99999880
+_cell_angle_gamma   89.99999835
+_symmetry_Int_Tables_number   1
+_chemical_formula_structural   Al2CdTe4
+_chemical_formula_sum   'Al2 Cd1 Te4'
+_cell_volume   256.34442304
+_cell_formula_units_Z   1
+loop_
+ _symmetry_equiv_pos_site_id
+ _symmetry_equiv_pos_as_xyz
+  1  'x, y, z'
+loop_
+ _atom_site_type_symbol
+ _atom_site_label
+ _atom_site_symmetry_multiplicity
+ _atom_site_fract_x
+ _atom_site_fract_y
+ _atom_site_fract_z
+ _atom_site_occupancy
+  Al  Al0  1  -0.00000047  -0.00000002  -0.00000002  1
+  Al  Al1  1  -0.00000002  0.49999999  0.49999999  1
+  Cd  Cd2  1  0.49999995  0.50000000  0.00000000  1
+  Te  Te3  1  0.22157549  0.24615808  0.25384238  1
+  Te  Te4  1  0.22157548  0.75384195  0.74615765  1
+  Te  Te5  1  0.77842479  0.24615782  0.74615788  1
+  Te  Te6  1  0.77842478  0.75384218  0.25384213  1
